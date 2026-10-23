@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapeo del proceso de apertura de cuentas sueldo — Guadalupe Salgado</title>
+<meta name="description" content="Service blueprint y mapa de stakeholders del proceso de apertura de cuentas sueldo en banca.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sans" style="width:100%; overflow-x:hidden;">
+
+  <div style="display:flex; justify-content:space-between; align-items:center; padding:26px 64px; border-bottom:1px solid rgba(255,255,255,0.08);">
+    <a href="index.html" class="nav-link" style="color:#F5F4F2; font-size:15px;">← Portfolio</a>
+    <div class="display" style="font-size:19px; font-weight:600;">Guadalupe Salgado</div>
+  </div>
+
+  <div style="padding:80px 64px 0 64px; max-width:960px; margin:0 auto;">
+    <span class="sans" style="font-size:12.5px; background:rgba(255,184,110,0.14); color:#FFB56E; padding:5px 12px; border-radius:999px; font-weight:500;">Service Design</span>
+    <h1 class="display" style="font-size:40px; font-weight:600; margin:22px 0 10px 0; line-height:1.2; max-width:720px; letter-spacing:-0.3px;">Mapeo del proceso de apertura de cuentas sueldo</h1>
+    <div class="sans" style="font-size:14px; color:rgba(245,244,242,0.46);">Service Design · Banca / Fintech — NovaBank <span style="font-style:italic; color:rgba(245,244,242,0.34);">(nombre representativo, grupo de 4 entidades bancarias)</span></div>
+  </div>
+
+  <div style="padding:0 64px; max-width:960px; margin:0 auto;">
+    <div style="display:flex; gap:40px; flex-wrap:wrap; padding:32px 0 36px 0; border-bottom:1px solid rgba(255,255,255,0.08); margin-top:20px;">
+      <div>
+        <div class="sans" style="font-size:11px; letter-spacing:1.2px; color:rgba(245,244,242,0.46); text-transform:uppercase;">Duración</div>
+        <div class="display" style="font-size:18px; font-weight:600; margin-top:4px;">3 meses</div>
+      </div>
+      <div>
+        <div class="sans" style="font-size:11px; letter-spacing:1.2px; color:rgba(245,244,242,0.46); text-transform:uppercase;">Áreas involucradas</div>
+        <div class="display" style="font-size:18px; font-weight:600; margin-top:4px;">Negocio, Dev, Datos, QA</div>
+      </div>
+      <div>
+        <div class="sans" style="font-size:11px; letter-spacing:1.2px; color:rgba(245,244,242,0.46); text-transform:uppercase;">Herramienta</div>
+        <div class="display" style="font-size:18px; font-weight:600; margin-top:4px;">FigJam</div>
+      </div>
+      <div>
+        <div class="sans" style="font-size:11px; letter-spacing:1.2px; color:rgba(245,244,242,0.46); text-transform:uppercase;">Backlog generado</div>
+        <div class="display" style="font-size:18px; font-weight:600; margin-top:4px;">~1 año</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="padding:56px 64px 100px 64px; max-width:960px; margin:0 auto; display:flex; flex-direction:column; gap:60px;">
+
+    <div>
+      <div class="sans" style="font-size:13px; letter-spacing:2px; color:#9C8CFF; font-weight:600; text-transform:uppercase; margin-bottom:14px;">El desafío</div>
+      <p class="sans" style="font-size:17px; line-height:1.75; color:rgba(245,244,242,0.74); margin:0; max-width:680px;">Cuando una empresa pedía cuentas sueldo para sus empleados, el proceso de apertura tenía fricciones repartidas por todo el servicio — en la carga del archivo de nómina, en la falta de trazabilidad hacia el empleador y el empleado, en los oficiales de sucursal que recibían tarjetas sin aviso previo — pero nadie las había puesto juntas todavía. Cada área veía su propio tramo; nadie tenía la foto completa.</p>
+    </div>
+
+    <div>
+      <div class="sans" style="font-size:13px; letter-spacing:2px; color:#9C8CFF; font-weight:600; text-transform:uppercase; margin-bottom:14px;">Mi rol</div>
+      <p class="sans" style="font-size:17px; line-height:1.75; color:rgba(245,244,242,0.74); margin:0 0 16px 0; max-width:680px;">Armé el journey completo del cliente empresa — desde que cargaba la nómina hasta que su empleado habilitaba los productos — trabajando con la lógica de un service blueprint en cuatro capas:</p>
+      <div style="display:flex; flex-direction:column; gap:10px; max-width:680px;">
+        <div style="display:flex; gap:12px; align-items:baseline;"><span class="display" style="color:#9C8CFF; font-size:16px; flex:0 0 18px; font-weight:600;">·</span><span class="sans" style="font-size:15px; color:rgba(245,244,242,0.74);"><strong>Frontstage:</strong> lo humano y tecnológico que el cliente ve.</span></div>
+        <div style="display:flex; gap:12px; align-items:baseline;"><span class="display" style="color:#9C8CFF; font-size:16px; flex:0 0 18px; font-weight:600;">·</span><span class="sans" style="font-size:15px; color:rgba(245,244,242,0.74);"><strong>Backstage:</strong> las acciones invisibles de operaciones.</span></div>
+        <div style="display:flex; gap:12px; align-items:baseline;"><span class="display" style="color:#9C8CFF; font-size:16px; flex:0 0 18px; font-weight:600;">·</span><span class="sans" style="font-size:15px; color:rgba(245,244,242,0.74);"><strong>Backstage systems:</strong> sistemas, procesos y soporte.</span></div>
+        <div style="display:flex; gap:12px; align-items:baseline;"><span class="display" style="color:#9C8CFF; font-size:16px; flex:0 0 18px; font-weight:600;">·</span><span class="sans" style="font-size:15px; color:rgba(245,244,242,0.74);"><strong>Puntos de contacto</strong> a lo largo de todo el recorrido.</span></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="sans" style="font-size:13px; letter-spacing:2px; color:#9C8CFF; font-weight:600; text-transform:uppercase; margin-bottom:18px;">Cómo lo resolví</div>
+      <p class="sans" style="font-size:16px; line-height:1.7; color:rgba(245,244,242,0.74); margin:0 0 24px 0; max-width:680px;">Durante 3 meses, en FigJam y junto con negocio mayorista, negocio minorista, desarrollo, datos y QA, fuimos marcando fricciones, inconsistencias y oportunidades sobre ese mapa. Para priorizar semejante volumen de hallazgos, usamos varias herramientas en conjunto.</p>
+
+      <div style="display:flex; align-items:stretch; gap:0;">
+        <div style="flex:1; background:#16161B; border:1px solid rgba(255,255,255,0.08); border-radius:14px; padding:20px 16px; display:flex; flex-direction:column; gap:10px; min-width:0;">
+          <div style="width:24px; height:24px; border-radius:50%; border:1.4px solid #9C8CFF; color:#9C8CFF; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:600;">1</div>
+          <div class="sans" style="font-size:14px; font-weight:600; line-height:1.3;">Matriz de priorización</div>
+        </div>
+        <div style="flex:0 0 28px; text-align:center; color:rgba(245,244,242,0.3); font-size:18px; align-self:center;">→</div>
+        <div style="flex:1; background:#16161B; border:1px solid rgba(255,255,255,0.08); border-radius:14px; padding:20px 16px; display:flex; flex-direction:column; gap:10px; min-width:0;">
+          <div style="width:24px; height:24px; border-radius:50%; border:1.4px solid #9C8CFF; color:#9C8CFF; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:600;">2</div>
+          <div class="sans" style="font-size:14px; font-weight:600; line-height:1.3;">How Might We</div>
+        </div>
+        <div style="flex:0 0 28px; text-align:center; color:rgba(245,244,242,0.3); font-size:18px; align-self:center;">→</div>
+        <div style="flex:1; background:#16161B; border:1px solid rgba(255,255,255,0.08); border-radius:14px; padding:20px 16px; display:flex; flex-direction:column; gap:10px; min-width:0;">
+          <div style="width:24px; height:24px; border-radius:50%; border:1.4px solid #9C8CFF; color:#9C8CFF; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:600;">3</div>
+          <div class="sans" style="font-size:14px; font-weight:600; line-height:1.3;">Certezas, suposiciones y dudas</div>
+        </div>
+        <div style="flex:0 0 28px; text-align:center; color:rgba(245,244,242,0.3); font-size:18px; align-self:center;">→</div>
+        <div style="flex:1; background:#16161B; border:1px solid rgba(255,255,255,0.08); border-radius:14px; padding:20px 16px; display:flex; flex-direction:column; gap:10px; min-width:0;">
+          <div style="width:24px; height:24px; border-radius:50%; border:1.4px solid #9C8CFF; color:#9C8CFF; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:600;">4</div>
+          <div class="sans" style="font-size:14px; font-weight:600; line-height:1.3;">Mapa de impacto</div>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:12px; margin-top:24px; flex-wrap:wrap;">
+        <div class="sans" style="font-size:13.5px; background:rgba(255,255,255,0.04); color:rgba(245,244,242,0.62); padding:10px 16px; border-radius:10px; border:1px dashed rgba(255,255,255,0.18);">"En la carga masiva, si al empleador se le complicaba armar el archivo, terminaba llamando al oficial de negocio para que se lo cargara él"</div>
+        <div class="sans" style="font-size:13.5px; background:rgba(255,255,255,0.04); color:rgba(245,244,242,0.62); padding:10px 16px; border-radius:10px; border:1px dashed rgba(255,255,255,0.18);">"Los oficiales no sabían que las tarjetas habían llegado a la sucursal hasta que el cliente preguntaba"</div>
+      </div>
+
+      <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:20px;">
+        <span class="tag">Journey Mapping</span>
+        <span class="tag">Service Blueprint</span>
+        <span class="tag">Roadmap &amp; épicas</span>
+      </div>
+    </div>
+
+    <div>
+      <div class="sans" style="font-size:13px; letter-spacing:2px; color:#9C8CFF; font-weight:600; text-transform:uppercase; margin-bottom:10px;">El service blueprint</div>
+      <p class="sans" style="font-size:15.5px; line-height:1.7; color:rgba(245,244,242,0.6); margin:0 0 20px 0; max-width:680px;">Versión simplificada del mapa que trabajamos en FigJam, mostrando dónde aparecían las fricciones más fuertes en cada capa del servicio.</p>
+
+      <div style="overflow-x:auto; border-radius:14px; border:1px solid rgba(255,255,255,0.08);">
+        <div style="display:grid; grid-template-columns: 168px repeat(5, minmax(164px,1fr)); gap:1px; background:rgba(255,255,255,0.06); min-width:980px;">
+
+          <div style="background:#0A0A0C;"></div>
+          <div class="bp-head">Carga de nómina<br><span style="font-weight:400; color:rgba(245,244,242,0.46);">(masiva o interactiva)</span></div>
+          <div class="bp-head">Procesamiento y calificación</div>
+          <div class="bp-head">Generación y envío de tarjeta</div>
+          <div class="bp-head">Entrega en sucursal</div>
+          <div class="bp-head">Habilitación y primer uso</div>
+
+          <div class="bp-lane" style="border-left:3px solid #9C8CFF;">Frontstage<br><span style="text-transform:none; font-size:10.5px;">empleador / empleado</span></div>
+          <div class="bp-cell">Carga el archivo de nómina o, en el alta interactiva, los datos uno a uno.</div>
+          <div class="bp-cell"><span class="bp-fric">Sin visibilidad</span> del estado de su solicitud ni posibilidad de hacer seguimiento.</div>
+          <div class="bp-cell">En la carga interactiva, <span class="bp-fric">no se le pedía el email</span>: no podía recibir novedades.</div>
+          <div class="bp-cell">Se acerca a la sucursal a retirar la tarjeta y habilitar la cuenta.</div>
+          <div class="bp-cell">Habilita la cuenta y accede a su sueldo.</div>
+
+          <div class="bp-lane" style="border-left:3px solid #FFB56E;">Backstage<br><span style="text-transform:none; font-size:10.5px;">oficiales / operaciones</span></div>
+          <div class="bp-cell">Si el archivo fallaba, el oficial terminaba armándolo y cargándolo él mismo.</div>
+          <div class="bp-cell">Valida datos mínimos y consulta la calificación crediticia.</div>
+          <div class="bp-cell">Genera formularios y arma la solicitud; sin dato de importe de acreditación, <span class="bp-fric">no podía calificar al empleado</span> para un producto.</div>
+          <div class="bp-cell"><span class="bp-fric">Recibía las tarjetas sin ninguna alerta previa</span> — se enteraba cuando el cliente preguntaba.</div>
+          <div class="bp-cell">Entrega la tarjeta y habilita el producto en sucursal.</div>
+
+          <div class="bp-lane" style="border-left:3px solid rgba(255,255,255,0.3);">Backstage systems</div>
+          <div class="bp-cell mono" style="font-size:11px;">Parametría · validación de formato del archivo</div>
+          <div class="bp-cell mono" style="font-size:11px;">CORE · Riesgos (calificación online)</div>
+          <div class="bp-cell mono" style="font-size:11px;">Formularios · Tarjetas (alta/WFU) · Integraciones</div>
+          <div class="bp-cell mono" style="font-size:11px;"><span class="bp-fric">Sin trazabilidad</span> del estado de envío ni rechazo</div>
+          <div class="bp-cell mono" style="font-size:11px;">HBI · Operaciones ABM (levanta restricciones)</div>
+
+        </div>
+      </div>
+      <div class="sans" style="font-size:12px; color:rgba(245,244,242,0.4); margin-top:10px; display:flex; align-items:center; gap:6px;"><span style="color:#FF8E72; font-weight:700;">●</span> fricción priorizada en las sesiones de mapeo</div>
+    </div>
+
+    <div>
+      <div class="sans" style="font-size:13px; letter-spacing:2px; color:#9C8CFF; font-weight:600; text-transform:uppercase; margin-bottom:16px;">Mapa de stakeholders</div>
+      <p class="sans" style="font-size:15.5px; line-height:1.7; color:rgba(245,244,242,0.6); margin:0 0 20px 0; max-width:680px;">El mapa de impacto que armamos mostraba quién podía ayudarnos a resolver cada fricción y por qué — así priorizamos con quién conversar primero.</p>
+      <div style="display:flex; gap:14px; flex-wrap:wrap;">
+        <div class="stk-card">
+          <div class="sans" style="font-size:11px; letter-spacing:1px; color:#9C8CFF; text-transform:uppercase; font-weight:600; margin-bottom:8px;">Negocio</div>
+          <div class="sans" style="font-size:13.5px; color:rgba(245,244,242,0.7); line-height:1.6;">Negocio mayorista &amp; minorista · Empresa empleadora (externo)</div>
+        </div>
+        <div class="stk-card">
+          <div class="sans" style="font-size:11px; letter-spacing:1px; color:#9C8CFF; text-transform:uppercase; font-weight:600; margin-bottom:8px;">Operaciones</div>
+          <div class="sans" style="font-size:13.5px; color:rgba(245,244,242,0.7); line-height:1.6;">Oficiales de sucursal · ABM de producto · Tarjetas · Mesa de ayuda (MAC)</div>
+        </div>
+        <div class="stk-card">
+          <div class="sans" style="font-size:11px; letter-spacing:1px; color:#9C8CFF; text-transform:uppercase; font-weight:600; margin-bottom:8px;">Riesgo &amp; cumplimiento</div>
+          <div class="sans" style="font-size:13.5px; color:rgba(245,244,242,0.7); line-height:1.6;">Riesgos · Riesgo operacional · Gestión de fraude de canales digitales · Legales</div>
+        </div>
+        <div class="stk-card">
+          <div class="sans" style="font-size:11px; letter-spacing:1px; color:#9C8CFF; text-transform:uppercase; font-weight:600; margin-bottom:8px;">Tecnología</div>
+          <div class="sans" style="font-size:13.5px; color:rgba(245,244,242,0.7); line-height:1.6;">Desarrollo · Datos · Parametría · Integraciones · Banca digital (HBI)</div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="sans" style="font-size:13px; letter-spacing:2px; color:#9C8CFF; font-weight:600; text-transform:uppercase; margin-bottom:14px;">El resultado</div>
+      <p class="sans" style="font-size:17px; line-height:1.75; color:rgba(245,244,242,0.74); margin:0 0 20px 0; max-width:680px;">Las mejoras se distribuyeron en más de 5 épicas y llenaron el backlog del equipo durante casi un año. Algunas, con impacto directo y medible:</p>
+
+      <div style="display:flex; gap:14px; flex-wrap:wrap; margin-bottom:24px;">
+        <div class="stk-card" style="min-width:200px;">
+          <div class="display" style="font-size:26px; color:#9C8CFF; font-weight:600;">~1.000 / 300 / 250 / 470</div>
+          <div class="sans" style="font-size:12.5px; color:rgba(245,244,242,0.5); margin-top:4px;">altas mensuales por entidad del grupo</div>
+        </div>
+        <div class="stk-card" style="min-width:200px;">
+          <div class="display" style="font-size:26px; color:#9C8CFF; font-weight:600;">24–48 hs → mismo día</div>
+          <div class="sans" style="font-size:12.5px; color:rgba(245,244,242,0.5); margin-top:4px;">procesamiento de la solicitud de alta</div>
+        </div>
+        <div class="stk-card" style="min-width:200px;">
+          <div class="display" style="font-size:26px; color:#9C8CFF; font-weight:600;">45%</div>
+          <div class="sans" style="font-size:12.5px; color:rgba(245,244,242,0.5); margin-top:4px;">de contratación de paquete sobre tarjetas vendidas</div>
+        </div>
+      </div>
+
+      <p class="sans" style="font-size:16px; line-height:1.75; color:rgba(245,244,242,0.74); margin:0 0 16px 0; max-width:680px;">Dos decisiones concretas que salieron del mapeo tuvieron efecto inmediato en el tiempo de acceso al sueldo: <strong>dejamos de emitir la tarjeta de crédito embozada</strong> en el alta digital del empleador — el hermanado con la tarjeta de débito era justamente lo que demoraba el envío hasta la sucursal — y <strong>empezamos a pedir el email del empleado</strong> en la carga interactiva, habilitando notificaciones sobre el estado de su solicitud.</p>
+
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:16px;">
+        <span class="sans" style="font-size:13px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.12); color:rgba(245,244,242,0.62); padding:8px 14px; border-radius:999px;">Trazabilidad</span>
+        <span class="sans" style="font-size:13px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.12); color:rgba(245,244,242,0.62); padding:8px 14px; border-radius:999px;">Pagos de haberes ágiles</span>
+        <span class="sans" style="font-size:13px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.12); color:rgba(245,244,242,0.62); padding:8px 14px; border-radius:999px;">Habilitación de productos</span>
+        <span class="sans" style="font-size:13px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.12); color:rgba(245,244,242,0.62); padding:8px 14px; border-radius:999px;">Seguimiento de beneficios y acuerdos</span>
+        <span class="sans" style="font-size:13px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.12); color:rgba(245,244,242,0.62); padding:8px 14px; border-radius:999px;">Procesos de agentes bancarios</span>
+      </div>
+
+      <p class="sans" style="font-size:15.5px; line-height:1.7; color:rgba(245,244,242,0.56); margin:0; max-width:680px; font-style:italic;">El mapa también dejó una alerta honesta para el siguiente ciclo: solo entre el 10% y el 30% de las tarjetas habilitadas registraban consumo. Abrir la cuenta más rápido no alcanza — quedó como la próxima pregunta a resolver sobre el servicio.</p>
+    </div>
+
+  </div>
+
+  <div style="background:#121215; border-top:1px solid rgba(255,255,255,0.08); padding:64px; display:flex; flex-direction:column; align-items:center; gap:16px; text-align:center;">
+    <div class="display" style="font-size:23px; color:#F5F4F2; font-weight:600;">¿Querés ver más proyectos?</div>
+    <a href="index.html" class="nav-link" style="color:#F5F4F2; font-size:15px; border-bottom:1px solid rgba(255,255,255,0.3); padding-bottom:2px;">← Volver al portfolio</a>
+  </div>
+
+</div>
+</body>
+</html>
