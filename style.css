@@ -12,8 +12,8 @@
   --paper-2: #E7E7E0;   /* deepest alt section bg */
   --line: rgba(35,35,242,0.22);
   --line-soft: rgba(16,16,20,0.1);
-  --card-a: #E3E3FF;
-  --card-b: #F8F8FF;
+  --card-a: #1414E6;    /* como trabajo card gradient: deep blue ... */
+  --card-b: #FFFFFF;    /* ...fading to white */
   --white: #FFFFFF;
   --fric: #B84A1E;
 }
@@ -33,29 +33,39 @@ img{ max-width:100%; }
 .card{ display:block; color:inherit; transition:opacity 0.18s ease; }
 .card:hover{ opacity:0.82; }
 
+/* ---------- Arrow chip (up-right arrow in a rounded square) ---------- */
+.chip{
+  flex:0 0 auto; display:inline-flex; align-items:center; justify-content:center;
+  width:30px; height:30px; border-radius:9px;
+  border:1.6px solid currentColor;
+}
+.chip svg{ width:15px; height:15px; display:block; }
+.chip-sm{ width:24px; height:24px; border-radius:7px; }
+.chip-sm svg{ width:12px; height:12px; }
+
 /* ---------- Buttons ---------- */
 .btn-primary, .btn-outline{
   font-family:'Cascadia Mono',monospace;
-  display:inline-flex; align-items:center; gap:12px;
+  display:inline-flex; align-items:center; gap:14px;
   font-size:14px; font-weight:600; letter-spacing:1px;
-  padding:14px 10px 14px 26px; border-radius:999px;
+  padding:8px 8px 8px 26px; border-radius:999px;
   transition:filter 0.18s ease, background 0.18s ease;
   white-space:nowrap;
 }
 .btn-primary{ background:var(--blue); color:var(--white); }
 .btn-primary:hover{ filter:brightness(1.12); }
-.btn-outline{ background:transparent; color:var(--blue); border:1.5px solid var(--blue); padding:12.5px 8.5px 12.5px 24.5px; }
+.btn-outline{ background:transparent; color:var(--blue); border:1.5px solid var(--blue); padding:6.5px 6.5px 6.5px 24.5px; }
 .btn-outline:hover{ background:rgba(35,35,242,0.06); }
-
-.arrow-chip{
-  flex:0 0 auto; width:28px; height:28px; border-radius:7px;
-  border:1.5px solid currentColor;
-  display:flex; align-items:center; justify-content:center;
-  font-size:15px; line-height:1;
+.btn-plain{
+  font-family:'Cascadia Mono',monospace;
+  display:inline-flex; align-items:center;
+  font-size:14px; font-weight:600; letter-spacing:1px;
+  padding:16px 30px; border-radius:999px; background:var(--blue); color:var(--white);
+  transition:filter 0.18s ease;
 }
+.btn-plain:hover{ filter:brightness(1.12); }
 
 .link-arrow{ display:inline-flex; align-items:center; gap:10px; font-weight:600; color:var(--blue); }
-.link-arrow .arrow-chip{ width:22px; height:22px; border-radius:6px; font-size:12px; }
 
 /* ---------- Tags / pills ---------- */
 .tag{
@@ -74,32 +84,31 @@ img{ max-width:100%; }
 /* ---------- Proyectos: divider list ---------- */
 .proj-row{
   display:flex; gap:40px; align-items:center;
-  padding:40px 0; border-top:1px solid var(--line);
+  padding:44px 0; border-top:1px solid var(--line);
 }
 .proj-row:last-child{ border-bottom:1px solid var(--line); }
-.proj-row .proj-tag-col{ flex:0 0 190px; }
 .proj-row .proj-body{ flex:1 1 0; min-width:0; }
-.proj-row .proj-stats{ flex:0 0 auto; display:flex; gap:28px; }
+.proj-row .proj-stats{ flex:0 0 auto; display:flex; align-items:center; gap:14px; }
+.proj-row .proj-stats .stat-sep{
+  width:26px; height:26px; border-radius:7px; border:1.5px solid var(--blue);
+  display:flex; align-items:center; justify-content:center; color:var(--blue); font-size:13px;
+}
 .proj-row:hover .proj-title{ color:var(--blue-deep); }
 .proj-title{ transition:color 0.18s ease; }
 
 /* ---------- Como trabajo: gradient cards ---------- */
 .work-card{
-  background:linear-gradient(160deg, var(--card-a) 0%, var(--card-b) 65%);
-  border:1px solid var(--line);
-  border-radius:22px;
-  padding:34px 30px;
+  background:linear-gradient(185deg, var(--card-a) 0%, var(--card-a) 38%, var(--card-b) 100%);
+  border-radius:26px;
+  padding:40px 32px;
+  min-height:340px;
   display:flex; flex-direction:column; gap:16px;
-}
-.work-icon{
-  width:40px; height:40px; border-radius:10px;
-  border:1.5px solid var(--blue);
-  display:flex; align-items:center; justify-content:center;
+  color:var(--white);
 }
 
 /* ---------- Trayectoria ---------- */
-.traj-row{ display:flex; gap:32px; padding:26px 0; border-top:1px solid var(--line); }
-.traj-row:last-child{ border-bottom:1px solid var(--line); }
+.traj-row{ display:flex; gap:32px; padding:34px 0; }
+.traj-col{ flex:1 1 0; text-align:right; }
 
 /* ---------- Stat badges ---------- */
 .stat-badge{
@@ -132,7 +141,7 @@ img{ max-width:100%; }
 /* ---------- Service blueprint (light theme) ---------- */
 .bp-head{ background:var(--blue); padding:13px 14px; font-family:'Cascadia Mono',monospace; font-size:12px; font-weight:600; color:var(--white); line-height:1.35; }
 .bp-lane{ background:var(--paper-2); padding:13px 14px; font-family:'Cascadia Mono',monospace; font-size:10.5px; letter-spacing:0.5px; color:var(--ink); opacity:0.78; display:flex; flex-direction:column; justify-content:center; gap:3px; }
-.bp-cell{ background:var(--white); padding:13px 14px; font-family:'Cascadia Mono',monospace; font-size:12px; line-height:1.55; color:var(--ink); opacity:0.86; }
+.bp-cell{ background:var(--white); padding:13px 14px; font-family:'Cascadia Mono',monospace; font-size:12px; line-height:1.55; color:var(--ink); opacity:1; }
 .bp-fric{ color:var(--fric); font-weight:700; }
 
 /* ---------- Pill badges (before/after) ---------- */
@@ -152,14 +161,18 @@ img{ max-width:100%; }
   div[style*="padding:64px"] { padding:40px 20px !important; }
   div[style*="padding:100px 64px"] { padding:60px 20px !important; }
   div[style*="padding:120px 64px"] { padding:70px 20px !important; }
-  h1.display { font-size: 30px !important; }
+  h1.display { font-size: 42px !important; }
+  h2.display { font-size: 32px !important; }
   div[style*="font-size:56px"] { font-size: 34px !important; }
+  div[style*="font-size:36px; font-weight:400; color:var(--blue); line-height:1.15"] { font-size:26px !important; }
+  .proj-row .proj-stats{ flex-wrap:wrap; }
   [data-cols] { grid-template-columns: 1fr !important; }
   div[style*="display:flex; align-items:center; gap:64px"] { flex-direction: column !important; }
   div[style*="display:flex; gap:80px; align-items:flex-start"] { flex-direction: column !important; gap:28px !important; }
   .span2 { grid-column: span 1 !important; }
   div[style*="justify-content:space-between"] { flex-wrap: wrap !important; row-gap: 10px !important; }
   .proj-row{ flex-direction:column !important; align-items:flex-start !important; gap:18px !important; }
-  .proj-row .proj-tag-col{ flex:0 0 auto !important; }
-  .traj-row{ flex-direction:column !important; gap:8px !important; }
+  .proj-row .proj-stats{ align-self:flex-start; }
+  .traj-row{ flex-direction:column !important; gap:10px !important; }
+  .traj-col{ text-align:left !important; }
 }
