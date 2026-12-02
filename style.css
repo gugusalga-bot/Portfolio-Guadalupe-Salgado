@@ -48,19 +48,19 @@ img{ max-width:100%; }
   font-family:'Cascadia Mono',monospace;
   display:inline-flex; align-items:center; gap:14px;
   font-size:14px; font-weight:600; letter-spacing:1px;
-  padding:12px 20px 12px 20px; border-radius:20px;
+  padding:12px 20px; border-radius:20px;
   transition:filter 0.18s ease, background 0.18s ease;
   white-space:nowrap;
 }
 .btn-primary{ background:var(--blue); color:var(--white); }
 .btn-primary:hover{ filter:brightness(1.12); }
-.btn-outline{ background:transparent; color:var(--blue); border:1.5px solid var(--blue); padding:12px 20px 12px 20px; }
+.btn-outline{ background:transparent; color:var(--blue); border:1.5px solid var(--blue); padding:12px 20px; }
 .btn-outline:hover{ background:rgba(35,35,242,0.06); }
 .btn-plain{
   font-family:'Cascadia Mono',monospace;
   display:inline-flex; align-items:center;
   font-size:14px; font-weight:600; letter-spacing:1px;
-  padding:20px 20px; border-radius:15px; background:var(--blue); color:var(--white);
+  padding:15px 20px; border-radius:15px; background:var(--blue); color:var(--white);
   transition:filter 0.18s ease;
 }
 .btn-plain:hover{ filter:brightness(1.12); }
