@@ -48,7 +48,7 @@ img{ max-width:100%; }
   font-family:'Cascadia Mono',monospace;
   display:inline-flex; align-items:center; gap:14px;
   font-size:14px; font-weight:600; letter-spacing:1px;
-  padding:8px 8px 8px 26px; border-radius:20px;
+  padding:24px 24px 24px 24px; border-radius:20px;
   transition:filter 0.18s ease, background 0.18s ease;
   white-space:nowrap;
 }
